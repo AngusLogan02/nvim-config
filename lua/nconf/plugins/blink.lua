@@ -5,6 +5,7 @@ cmp.setup({
 	keymap = {
 		-- similar to vscode
 		preset = "super-tab",
+		["<C-j>"] = { "show", "show_documentation", "hide_documentation" },
 	},
 
 	completion = {},
